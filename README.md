@@ -2,9 +2,6 @@
 
 # ⚡ Computer Efficiency Mastery: The Supreme Master Manifesto
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > "Bilgisayarını değil, bilgisayarın seni kullansın. Uzvun gibi olsun; düşünce hızıyla aksiyon al. Artık sadece bir kullanıcı değilsin, sen bir sistem mimarısın." — Power User Motto
 
 ![Total Files](https://img.shields.io/github/directory-file-count/bahattinyunus/computer-productivity-lab?style=for-the-badge)
